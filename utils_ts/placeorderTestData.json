@@ -1,0 +1,12 @@
+[
+    {
+        "username": "test@stampli.com",
+        "password": "smth",
+        "productName": "test product"
+    },
+    {
+        "username": "another@stampli.com",
+        "password": "another pwd",
+        "productName": "another product"
+    }
+]

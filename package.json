@@ -1,0 +1,27 @@
+{
+  "name": "firstproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "howToRunInConnsolle": "npm run SciptName like apiTests",
+    "testregression": "npx playwright test",
+    "webTests": "npx playwright test --grep @Web",
+    "apiTests": "npx playwright test --grep @API",
+    "safariNewConfig": "npx playwright test --config playwright.config1.js --project=safari",
+    "test": "npx playwright test tests/WebApiPart1.spec.js --headed",
+    "CucumberRegression":"npx cucumber-js --tags '@Regression --retry 1 --exit --format html:cucumber-report.html"
+  }, 
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "exceljs": "^4.4.0"
+  }
+}
